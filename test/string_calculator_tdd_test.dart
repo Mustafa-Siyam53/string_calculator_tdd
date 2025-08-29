@@ -12,4 +12,8 @@ void main() {
   test('single number returns itself', () {
     expect(calc.add('1'), 1);
   });
+
+  test('two numbers return their sum', () {
+    expect(calc.add('1,2'), 3);
+  });
 }
