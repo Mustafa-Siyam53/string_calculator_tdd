@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="NONE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="29a704f1-1f44-4ee8-a8e7-cb67f9d0ee6b" name="Changes" comment="Commit By Mustafa_S 29/08/2025&#10;&#10;Added a README.md for your better understanding" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Mustafa-Siyam53/string_calculator_tdd",
+    "accountId": "4d1ccd81-24d8-4e64-b81b-b46c4c55984c"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 1
+}]]></component>
+  <component name="ProjectId" id="31wrpjeRoWZjZy3244IN6RcD86g" />
+  <component name="ProjectViewState">
+    <option name="autoscrollFromSource" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Dart Command Line App.string_calculator_tdd.dart.executor": "Run",
+    "Dart Test.Tests in string_calculator_tdd_test.dart.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "dart.analysis.tool.window.visible": "false",
+    "git-widget-placeholder": "master",
+    "settings.editor.selected.configurable": "flutter.settings",
+    "show.migrate.to.gradle.popup": "false"
+  }
+}]]></component>
+  <component name="RunManager" selected="Dart Command Line App.string_calculator_tdd.dart">
+    <configuration name="string_calculator_tdd.dart" type="DartCommandLineRunConfigurationType" factoryName="Dart Command Line Application" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/lib/string_calculator_tdd.dart" />
+      <option name="workingDirectory" value="$PROJECT_DIR$" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Tests in string_calculator_tdd_test.dart" type="DartTestRunConfigurationType" factoryName="Dart Test" temporary="true" nameIsGenerated="true">
+      <option name="filePath" value="$PROJECT_DIR$/test/string_calculator_tdd_test.dart" />
+      <option name="testName" value="string_calculator_tdd_test.dart" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Dart Command Line App.string_calculator_tdd.dart" />
+        <item itemvalue="Dart Test.Tests in string_calculator_tdd_test.dart" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="29a704f1-1f44-4ee8-a8e7-cb67f9d0ee6b" name="Changes" comment="" />
+      <created>1756446162640</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1756446162640</updated>
+    </task>
+    <task id="LOCAL-00001" summary="First Commit By MS 29/08/2025&#10;setup dart project with lib and test folder">
+      <option name="closed" value="true" />
+      <created>1756446437760</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1756446437760</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Commit By MS 29/08/2025&#10;Add empty string returns 0">
+      <option name="closed" value="true" />
+      <created>1756446755948</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1756446755948</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Commit By MS 29/08/2025&#10;Handle one number">
+      <option name="closed" value="true" />
+      <created>1756446859195</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1756446859195</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Commit By MS 29/08/2025&#10;Handle two numbers">
+      <option name="closed" value="true" />
+      <created>1756446939498</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1756446939498</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Commit By MS 29/08/2025&#10;Handle unknown amount of numbers">
+      <option name="closed" value="true" />
+      <created>1756446973602</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1756446973602</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Commit By Mustafa_S 29/08/2025&#10;&#10;Changed the Code Completely and this are the test cases which i added:- &#10;&#10;1. add test for empty string returning 0&#10;   return 0 for empty string&#10;2. add test for single number&#10;   support single number input&#10;3. add test for two numbers&#10;   support comma delimiter&#10;4. add test for new line delimiter&#10;   support newline delimiter&#10;5. add test for custom delimiters&#10;   support custom delimiters&#10;6. add test for negatives&#10;   throw exception for negatives&#10;7. add test for ignoring numbers &gt; 1000&#10;   ignore numbers &gt; 1000&#10;8. add tests for multiple delimiters&#10;   support multiple delimiters&#10;9. add tests for getCalledCount&#10;   track number of calls">
+      <option name="closed" value="true" />
+      <created>1756447352705</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1756447352705</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Commit By Mustafa_S 29/08/2025&#10;&#10;Added a README.md for your better understanding">
+      <option name="closed" value="true" />
+      <created>1756447643458</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1756447643458</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="First Commit By MS 29/08/2025&#10;setup dart project with lib and test folder" />
+    <MESSAGE value="Commit By MS 29/08/2025&#10;Add empty string returns 0" />
+    <MESSAGE value="Commit By MS 29/08/2025&#10;Handle one number" />
+    <MESSAGE value="Commit By MS 29/08/2025&#10;Handle two numbers" />
+    <MESSAGE value="Commit By MS 29/08/2025&#10;Handle unknown amount of numbers" />
+    <MESSAGE value="Commit By Mustafa_S 29/08/2025&#10;&#10;Changed the Code Completely and this are the test cases which i added:- &#10;&#10;1. add test for empty string returning 0&#10;   return 0 for empty string&#10;2. add test for single number&#10;   support single number input&#10;3. add test for two numbers&#10;   support comma delimiter&#10;4. add test for new line delimiter&#10;   support newline delimiter&#10;5. add test for custom delimiters&#10;   support custom delimiters&#10;6. add test for negatives&#10;   throw exception for negatives&#10;7. add test for ignoring numbers &gt; 1000&#10;   ignore numbers &gt; 1000&#10;8. add tests for multiple delimiters&#10;   support multiple delimiters&#10;9. add tests for getCalledCount&#10;   track number of calls" />
+    <MESSAGE value="Commit By Mustafa_S 29/08/2025&#10;&#10;Added a README.md for your better understanding" />
+    <option name="LAST_COMMIT_MESSAGE" value="Commit By Mustafa_S 29/08/2025&#10;&#10;Added a README.md for your better understanding" />
+  </component>
+</project>
